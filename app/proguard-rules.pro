@@ -1,1 +1,1 @@
--keep class com.darkmodestudio.deadzone.** { *; }\n
+-keep class com.darkmodestudio.deadzone.** { *; }
